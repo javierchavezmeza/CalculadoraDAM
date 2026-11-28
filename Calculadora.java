@@ -13,6 +13,6 @@ public class Calculadora {
 }
     public static void main(String[] args) {
         Calculadora calc = new Calculadora();
-        System.out.println("Calculadora de Javier Chavez (1º DAM) - Suma: " + calc.sumar(3, 7));
+        System.out.println("CalculadoraDAM de Javier Chavez - 1º DAM");
     }
 }
